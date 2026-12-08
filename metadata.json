@@ -1,0 +1,6 @@
+{
+  "name": "Nirala",
+  "description": "A private, encrypted, multilingual AI sanctuary for emotional comfort, mood-aware guidance, voice conversation, and offline reflection.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
